@@ -45,7 +45,7 @@ train_rl.py \
 --parallel \
 --use_cuda 
 
-## Encode 
+## Encode
 It's easy to compute your own sentence embeddings:
 ```python
 sentences=["I transform pre-trained language models into universal text encoders."]
